@@ -1,0 +1,12 @@
+{
+  "name": "Naya Sawera Order Pro",
+  "description": "Professional purchase order management for Naya Sawera distributors with AI voice features.",
+  "short_name": "NayaSawera",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#7A2B83",
+  "background_color": "#FEFCE8",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
